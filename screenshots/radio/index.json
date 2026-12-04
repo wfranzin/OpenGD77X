@@ -1,0 +1,1512 @@
+[
+ {
+  "file": "start-up.png",
+  "path": [],
+  "title": "Start-up screen"
+ },
+ {
+  "file": "channel-screen.png",
+  "path": [],
+  "title": "Channel screen"
+ },
+ {
+  "file": "channel-details-sk1.png",
+  "path": [
+   "SK1 held"
+  ],
+  "title": "Channel details while SK1 is held"
+ },
+ {
+  "file": "vfo-screen.png",
+  "path": [
+   "Red"
+  ],
+  "title": "VFO screen"
+ },
+ {
+  "file": "vfo-details-sk1.png",
+  "path": [
+   "Red",
+   "SK1 held"
+  ],
+  "title": "VFO details while SK1 is held"
+ },
+ {
+  "file": "vfo-quick-menu.png",
+  "path": [
+   "Red",
+   "Orange"
+  ],
+  "title": "VFO quick menu"
+ },
+ {
+  "file": "vfo-quick-menu-02.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x1"
+  ],
+  "title": "VFO quick menu, line 2"
+ },
+ {
+  "file": "vfo-quick-menu-03.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x2"
+  ],
+  "title": "VFO quick menu, line 3"
+ },
+ {
+  "file": "vfo-quick-menu-04.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x3"
+  ],
+  "title": "VFO quick menu, line 4"
+ },
+ {
+  "file": "vfo-quick-menu-05.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x4"
+  ],
+  "title": "VFO quick menu, line 5"
+ },
+ {
+  "file": "vfo-quick-menu-06.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x5"
+  ],
+  "title": "VFO quick menu, line 6"
+ },
+ {
+  "file": "vfo-quick-menu-07.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x6"
+  ],
+  "title": "VFO quick menu, line 7"
+ },
+ {
+  "file": "vfo-quick-menu-08.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x7"
+  ],
+  "title": "VFO quick menu, line 8"
+ },
+ {
+  "file": "vfo-quick-menu-09.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x8"
+  ],
+  "title": "VFO quick menu, line 9"
+ },
+ {
+  "file": "vfo-quick-menu-10.png",
+  "path": [
+   "Red",
+   "Orange",
+   "Down x9"
+  ],
+  "title": "VFO quick menu, line 10"
+ },
+ {
+  "file": "transmit.png",
+  "path": [
+   "PTT held"
+  ],
+  "title": "Transmitting (PTT held)"
+ },
+ {
+  "file": "channel-quick-menu.png",
+  "path": [
+   "Orange"
+  ],
+  "title": "Channel quick menu"
+ },
+ {
+  "file": "channel-quick-menu-02.png",
+  "path": [
+   "Orange",
+   "Down x1"
+  ],
+  "title": "Channel quick menu, line 2"
+ },
+ {
+  "file": "channel-quick-menu-03.png",
+  "path": [
+   "Orange",
+   "Down x2"
+  ],
+  "title": "Channel quick menu, line 3"
+ },
+ {
+  "file": "channel-quick-menu-04.png",
+  "path": [
+   "Orange",
+   "Down x3"
+  ],
+  "title": "Channel quick menu, line 4"
+ },
+ {
+  "file": "channel-quick-menu-05.png",
+  "path": [
+   "Orange",
+   "Down x4"
+  ],
+  "title": "Channel quick menu, line 5"
+ },
+ {
+  "file": "menu.png",
+  "path": [
+   "Green"
+  ],
+  "title": "Main menu"
+ },
+ {
+  "file": "menu-02.png",
+  "path": [
+   "Green",
+   "Down x1"
+  ],
+  "title": "Main menu, line 2"
+ },
+ {
+  "file": "menu-03.png",
+  "path": [
+   "Green",
+   "Down x2"
+  ],
+  "title": "Main menu, line 3"
+ },
+ {
+  "file": "menu-04.png",
+  "path": [
+   "Green",
+   "Down x3"
+  ],
+  "title": "Main menu, line 4"
+ },
+ {
+  "file": "menu-05.png",
+  "path": [
+   "Green",
+   "Down x4"
+  ],
+  "title": "Main menu, line 5"
+ },
+ {
+  "file": "menu-06.png",
+  "path": [
+   "Green",
+   "Down x5"
+  ],
+  "title": "Main menu, line 6"
+ },
+ {
+  "file": "menu-07.png",
+  "path": [
+   "Green",
+   "Down x6"
+  ],
+  "title": "Main menu, line 7"
+ },
+ {
+  "file": "menu-08.png",
+  "path": [
+   "Green",
+   "Down x7"
+  ],
+  "title": "Main menu, line 8"
+ },
+ {
+  "file": "menu-09.png",
+  "path": [
+   "Green",
+   "Down x8"
+  ],
+  "title": "Main menu, line 9"
+ },
+ {
+  "file": "channel-zones.png",
+  "path": [
+   "Green",
+   "Channel Zones"
+  ],
+  "title": "Channel Zones"
+ },
+ {
+  "file": "channel-zones-02.png",
+  "path": [
+   "Green",
+   "Channel Zones",
+   "Down x1"
+  ],
+  "title": "Channel Zones, line 2"
+ },
+ {
+  "file": "channel-settings.png",
+  "path": [
+   "Green",
+   "Channel Settings"
+  ],
+  "title": "Channel Settings"
+ },
+ {
+  "file": "channel-settings-02.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x1"
+  ],
+  "title": "Channel Settings, line 2"
+ },
+ {
+  "file": "channel-settings-03.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x2"
+  ],
+  "title": "Channel Settings, line 3"
+ },
+ {
+  "file": "channel-settings-04.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x3"
+  ],
+  "title": "Channel Settings, line 4"
+ },
+ {
+  "file": "channel-settings-05.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x4"
+  ],
+  "title": "Channel Settings, line 5"
+ },
+ {
+  "file": "channel-settings-06.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x5"
+  ],
+  "title": "Channel Settings, line 6"
+ },
+ {
+  "file": "channel-settings-07.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x6"
+  ],
+  "title": "Channel Settings, line 7"
+ },
+ {
+  "file": "channel-settings-08.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x7"
+  ],
+  "title": "Channel Settings, line 8"
+ },
+ {
+  "file": "channel-settings-09.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x8"
+  ],
+  "title": "Channel Settings, line 9"
+ },
+ {
+  "file": "channel-settings-10.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x9"
+  ],
+  "title": "Channel Settings, line 10"
+ },
+ {
+  "file": "channel-settings-11.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x10"
+  ],
+  "title": "Channel Settings, line 11"
+ },
+ {
+  "file": "channel-settings-12.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x11"
+  ],
+  "title": "Channel Settings, line 12"
+ },
+ {
+  "file": "channel-settings-13.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x12"
+  ],
+  "title": "Channel Settings, line 13"
+ },
+ {
+  "file": "channel-settings-14.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x13"
+  ],
+  "title": "Channel Settings, line 14"
+ },
+ {
+  "file": "channel-settings-15.png",
+  "path": [
+   "Green",
+   "Channel Settings",
+   "Down x14"
+  ],
+  "title": "Channel Settings, line 15"
+ },
+ {
+  "file": "stations-heard.png",
+  "path": [
+   "Green",
+   "Stations Heard"
+  ],
+  "title": "Stations Heard"
+ },
+ {
+  "file": "signal-meter.png",
+  "path": [
+   "Green",
+   "Signal Meter"
+  ],
+  "title": "Signal Meter"
+ },
+ {
+  "file": "dtmf-contacts.png",
+  "path": [
+   "Green",
+   "DTMF Contacts"
+  ],
+  "title": "DTMF Contacts"
+ },
+ {
+  "file": "network-startup.png",
+  "path": [
+   "Green",
+   "Network Startup"
+  ],
+  "title": "Network Startup"
+ },
+ {
+  "file": "radio-settings.png",
+  "path": [
+   "Green",
+   "Radio Settings"
+  ],
+  "title": "Radio Settings"
+ },
+ {
+  "file": "radio-settings-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x1"
+  ],
+  "title": "Radio Settings, line 2"
+ },
+ {
+  "file": "radio-settings-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x2"
+  ],
+  "title": "Radio Settings, line 3"
+ },
+ {
+  "file": "radio-settings-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x3"
+  ],
+  "title": "Radio Settings, line 4"
+ },
+ {
+  "file": "radio-settings-05.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x4"
+  ],
+  "title": "Radio Settings, line 5"
+ },
+ {
+  "file": "radio-settings-06.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x5"
+  ],
+  "title": "Radio Settings, line 6"
+ },
+ {
+  "file": "radio-settings-07.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x6"
+  ],
+  "title": "Radio Settings, line 7"
+ },
+ {
+  "file": "radio-settings-08.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x7"
+  ],
+  "title": "Radio Settings, line 8"
+ },
+ {
+  "file": "radio-settings-09.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x8"
+  ],
+  "title": "Radio Settings, line 9"
+ },
+ {
+  "file": "radio-settings-10.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Down x9"
+  ],
+  "title": "Radio Settings, line 10"
+ },
+ {
+  "file": "radio-settings-my-callsign.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "My Callsign"
+  ],
+  "title": "Radio Settings > My Callsign"
+ },
+ {
+  "file": "radio-settings-general-setup.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup"
+  ],
+  "title": "Radio Settings > General Setup"
+ },
+ {
+  "file": "radio-settings-general-setup-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x1"
+  ],
+  "title": "Radio Settings > General Setup, line 2"
+ },
+ {
+  "file": "radio-settings-general-setup-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x2"
+  ],
+  "title": "Radio Settings > General Setup, line 3"
+ },
+ {
+  "file": "radio-settings-general-setup-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x3"
+  ],
+  "title": "Radio Settings > General Setup, line 4"
+ },
+ {
+  "file": "radio-settings-general-setup-05.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x4"
+  ],
+  "title": "Radio Settings > General Setup, line 5"
+ },
+ {
+  "file": "radio-settings-general-setup-06.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x5"
+  ],
+  "title": "Radio Settings > General Setup, line 6"
+ },
+ {
+  "file": "radio-settings-general-setup-07.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x6"
+  ],
+  "title": "Radio Settings > General Setup, line 7"
+ },
+ {
+  "file": "radio-settings-general-setup-08.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x7"
+  ],
+  "title": "Radio Settings > General Setup, line 8"
+ },
+ {
+  "file": "radio-settings-general-setup-09.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x8"
+  ],
+  "title": "Radio Settings > General Setup, line 9"
+ },
+ {
+  "file": "radio-settings-general-setup-10.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x9"
+  ],
+  "title": "Radio Settings > General Setup, line 10"
+ },
+ {
+  "file": "radio-settings-general-setup-11.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "General Setup",
+   "Down x10"
+  ],
+  "title": "Radio Settings > General Setup, line 11"
+ },
+ {
+  "file": "radio-settings-scan-transmit.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit"
+  ],
+  "title": "Radio Settings > Scan & Transmit"
+ },
+ {
+  "file": "radio-settings-scan-transmit-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x1"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 2"
+ },
+ {
+  "file": "radio-settings-scan-transmit-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x2"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 3"
+ },
+ {
+  "file": "radio-settings-scan-transmit-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x3"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 4"
+ },
+ {
+  "file": "radio-settings-scan-transmit-05.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x4"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 5"
+ },
+ {
+  "file": "radio-settings-scan-transmit-06.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x5"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 6"
+ },
+ {
+  "file": "radio-settings-scan-transmit-07.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x6"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 7"
+ },
+ {
+  "file": "radio-settings-scan-transmit-08.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x7"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 8"
+ },
+ {
+  "file": "radio-settings-scan-transmit-09.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x8"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 9"
+ },
+ {
+  "file": "radio-settings-scan-transmit-10.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Scan & Transmit",
+   "Down x9"
+  ],
+  "title": "Radio Settings > Scan & Transmit, line 10"
+ },
+ {
+  "file": "radio-settings-display-lights.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights"
+  ],
+  "title": "Radio Settings > Display & Lights"
+ },
+ {
+  "file": "radio-settings-display-lights-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x1"
+  ],
+  "title": "Radio Settings > Display & Lights, line 2"
+ },
+ {
+  "file": "radio-settings-display-lights-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x2"
+  ],
+  "title": "Radio Settings > Display & Lights, line 3"
+ },
+ {
+  "file": "radio-settings-display-lights-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x3"
+  ],
+  "title": "Radio Settings > Display & Lights, line 4"
+ },
+ {
+  "file": "radio-settings-display-lights-05.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x4"
+  ],
+  "title": "Radio Settings > Display & Lights, line 5"
+ },
+ {
+  "file": "radio-settings-display-lights-06.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x5"
+  ],
+  "title": "Radio Settings > Display & Lights, line 6"
+ },
+ {
+  "file": "radio-settings-display-lights-07.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x6"
+  ],
+  "title": "Radio Settings > Display & Lights, line 7"
+ },
+ {
+  "file": "radio-settings-display-lights-08.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x7"
+  ],
+  "title": "Radio Settings > Display & Lights, line 8"
+ },
+ {
+  "file": "radio-settings-display-lights-09.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x8"
+  ],
+  "title": "Radio Settings > Display & Lights, line 9"
+ },
+ {
+  "file": "radio-settings-display-lights-10.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x9"
+  ],
+  "title": "Radio Settings > Display & Lights, line 10"
+ },
+ {
+  "file": "radio-settings-display-lights-11.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x10"
+  ],
+  "title": "Radio Settings > Display & Lights, line 11"
+ },
+ {
+  "file": "radio-settings-display-lights-12.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x11"
+  ],
+  "title": "Radio Settings > Display & Lights, line 12"
+ },
+ {
+  "file": "radio-settings-display-lights-13.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Display & Lights",
+   "Down x12"
+  ],
+  "title": "Radio Settings > Display & Lights, line 13"
+ },
+ {
+  "file": "radio-settings-audio-tones.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones"
+  ],
+  "title": "Radio Settings > Audio & Tones"
+ },
+ {
+  "file": "radio-settings-audio-tones-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones",
+   "Down x1"
+  ],
+  "title": "Radio Settings > Audio & Tones, line 2"
+ },
+ {
+  "file": "radio-settings-audio-tones-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones",
+   "Down x2"
+  ],
+  "title": "Radio Settings > Audio & Tones, line 3"
+ },
+ {
+  "file": "radio-settings-audio-tones-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones",
+   "Down x3"
+  ],
+  "title": "Radio Settings > Audio & Tones, line 4"
+ },
+ {
+  "file": "radio-settings-audio-tones-05.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones",
+   "Down x4"
+  ],
+  "title": "Radio Settings > Audio & Tones, line 5"
+ },
+ {
+  "file": "radio-settings-audio-tones-06.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones",
+   "Down x5"
+  ],
+  "title": "Radio Settings > Audio & Tones, line 6"
+ },
+ {
+  "file": "radio-settings-audio-tones-07.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones",
+   "Down x6"
+  ],
+  "title": "Radio Settings > Audio & Tones, line 7"
+ },
+ {
+  "file": "radio-settings-audio-tones-08.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones",
+   "Down x7"
+  ],
+  "title": "Radio Settings > Audio & Tones, line 8"
+ },
+ {
+  "file": "radio-settings-audio-tones-09.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Audio & Tones",
+   "Down x8"
+  ],
+  "title": "Radio Settings > Audio & Tones, line 9"
+ },
+ {
+  "file": "radio-settings-sv-settings.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings"
+  ],
+  "title": "Radio Settings > SV Settings"
+ },
+ {
+  "file": "radio-settings-sv-settings-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x1"
+  ],
+  "title": "Radio Settings > SV Settings, line 2"
+ },
+ {
+  "file": "radio-settings-sv-settings-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x2"
+  ],
+  "title": "Radio Settings > SV Settings, line 3"
+ },
+ {
+  "file": "radio-settings-sv-settings-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x3"
+  ],
+  "title": "Radio Settings > SV Settings, line 4"
+ },
+ {
+  "file": "radio-settings-sv-settings-05.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x4"
+  ],
+  "title": "Radio Settings > SV Settings, line 5"
+ },
+ {
+  "file": "radio-settings-sv-settings-06.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x5"
+  ],
+  "title": "Radio Settings > SV Settings, line 6"
+ },
+ {
+  "file": "radio-settings-sv-settings-07.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x6"
+  ],
+  "title": "Radio Settings > SV Settings, line 7"
+ },
+ {
+  "file": "radio-settings-sv-settings-08.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x7"
+  ],
+  "title": "Radio Settings > SV Settings, line 8"
+ },
+ {
+  "file": "radio-settings-sv-settings-09.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x8"
+  ],
+  "title": "Radio Settings > SV Settings, line 9"
+ },
+ {
+  "file": "radio-settings-sv-settings-10.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x9"
+  ],
+  "title": "Radio Settings > SV Settings, line 10"
+ },
+ {
+  "file": "radio-settings-sv-settings-11.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x10"
+  ],
+  "title": "Radio Settings > SV Settings, line 11"
+ },
+ {
+  "file": "radio-settings-sv-settings-12.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "SV Settings",
+   "Down x11"
+  ],
+  "title": "Radio Settings > SV Settings, line 12"
+ },
+ {
+  "file": "radio-settings-network-settings.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings"
+  ],
+  "title": "Radio Settings > Network Settings"
+ },
+ {
+  "file": "radio-settings-network-settings-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x1"
+  ],
+  "title": "Radio Settings > Network Settings, line 2"
+ },
+ {
+  "file": "radio-settings-network-settings-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x2"
+  ],
+  "title": "Radio Settings > Network Settings, line 3"
+ },
+ {
+  "file": "radio-settings-network-settings-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x3"
+  ],
+  "title": "Radio Settings > Network Settings, line 4"
+ },
+ {
+  "file": "radio-settings-network-settings-05.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x4"
+  ],
+  "title": "Radio Settings > Network Settings, line 5"
+ },
+ {
+  "file": "radio-settings-network-settings-06.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x5"
+  ],
+  "title": "Radio Settings > Network Settings, line 6"
+ },
+ {
+  "file": "radio-settings-network-settings-07.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x6"
+  ],
+  "title": "Radio Settings > Network Settings, line 7"
+ },
+ {
+  "file": "radio-settings-network-settings-08.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x7"
+  ],
+  "title": "Radio Settings > Network Settings, line 8"
+ },
+ {
+  "file": "radio-settings-network-settings-09.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x8"
+  ],
+  "title": "Radio Settings > Network Settings, line 9"
+ },
+ {
+  "file": "radio-settings-network-settings-10.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x9"
+  ],
+  "title": "Radio Settings > Network Settings, line 10"
+ },
+ {
+  "file": "radio-settings-network-settings-11.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x10"
+  ],
+  "title": "Radio Settings > Network Settings, line 11"
+ },
+ {
+  "file": "radio-settings-network-settings-12.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Network Settings",
+   "Down x11"
+  ],
+  "title": "Radio Settings > Network Settings, line 12"
+ },
+ {
+  "file": "radio-settings-high-security.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "High Security"
+  ],
+  "title": "Radio Settings > High Security"
+ },
+ {
+  "file": "radio-settings-high-security-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "High Security",
+   "Down x1"
+  ],
+  "title": "Radio Settings > High Security, line 2"
+ },
+ {
+  "file": "radio-settings-high-security-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "High Security",
+   "Down x2"
+  ],
+  "title": "Radio Settings > High Security, line 3"
+ },
+ {
+  "file": "radio-settings-high-security-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "High Security",
+   "Down x3"
+  ],
+  "title": "Radio Settings > High Security, line 4"
+ },
+ {
+  "file": "radio-settings-memory-reset.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset"
+  ],
+  "title": "Radio Settings > Memory & Reset"
+ },
+ {
+  "file": "radio-settings-memory-reset-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x1"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 2"
+ },
+ {
+  "file": "radio-settings-memory-reset-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x2"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 3"
+ },
+ {
+  "file": "radio-settings-memory-reset-04.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x3"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 4"
+ },
+ {
+  "file": "radio-settings-memory-reset-05.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x4"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 5"
+ },
+ {
+  "file": "radio-settings-memory-reset-06.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x5"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 6"
+ },
+ {
+  "file": "radio-settings-memory-reset-07.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x6"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 7"
+ },
+ {
+  "file": "radio-settings-memory-reset-08.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x7"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 8"
+ },
+ {
+  "file": "radio-settings-memory-reset-09.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x8"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 9"
+ },
+ {
+  "file": "radio-settings-memory-reset-10.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x9"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 10"
+ },
+ {
+  "file": "radio-settings-memory-reset-11.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x10"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 11"
+ },
+ {
+  "file": "radio-settings-memory-reset-12.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x11"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 12"
+ },
+ {
+  "file": "radio-settings-memory-reset-13.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x12"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 13"
+ },
+ {
+  "file": "radio-settings-memory-reset-14.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x13"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 14"
+ },
+ {
+  "file": "radio-settings-memory-reset-15.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Memory & Reset",
+   "Down x14"
+  ],
+  "title": "Radio Settings > Memory & Reset, line 15"
+ },
+ {
+  "file": "radio-settings-calibration.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Calibration"
+  ],
+  "title": "Radio Settings > Calibration"
+ },
+ {
+  "file": "radio-settings-calibration-02.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Calibration",
+   "Down x1"
+  ],
+  "title": "Radio Settings > Calibration, line 2"
+ },
+ {
+  "file": "radio-settings-calibration-03.png",
+  "path": [
+   "Green",
+   "Radio Settings",
+   "Calibration",
+   "Down x2"
+  ],
+  "title": "Radio Settings > Calibration, line 3"
+ },
+ {
+  "file": "battery-temp.png",
+  "path": [
+   "Green",
+   "Battery & Temp"
+  ],
+  "title": "Battery & Temp"
+ },
+ {
+  "file": "battery-temp-02.png",
+  "path": [
+   "Green",
+   "Battery & Temp",
+   "Down x1"
+  ],
+  "title": "Battery & Temp, line 2"
+ },
+ {
+  "file": "battery-temp-03.png",
+  "path": [
+   "Green",
+   "Battery & Temp",
+   "Down x2"
+  ],
+  "title": "Battery & Temp, line 3"
+ },
+ {
+  "file": "battery-temp-04.png",
+  "path": [
+   "Green",
+   "Battery & Temp",
+   "Down x3"
+  ],
+  "title": "Battery & Temp, line 4"
+ },
+ {
+  "file": "battery-temp-05.png",
+  "path": [
+   "Green",
+   "Battery & Temp",
+   "Down x4"
+  ],
+  "title": "Battery & Temp, line 5"
+ },
+ {
+  "file": "about-opengd77x.png",
+  "path": [
+   "Green",
+   "About OpenGD77X"
+  ],
+  "title": "About OpenGD77X"
+ },
+ {
+  "file": "about-opengd77x-02.png",
+  "path": [
+   "Green",
+   "About OpenGD77X",
+   "Down x1"
+  ],
+  "title": "About OpenGD77X, line 2"
+ },
+ {
+  "file": "about-opengd77x-03.png",
+  "path": [
+   "Green",
+   "About OpenGD77X",
+   "Down x2"
+  ],
+  "title": "About OpenGD77X, line 3"
+ },
+ {
+  "file": "about-opengd77x-04.png",
+  "path": [
+   "Green",
+   "About OpenGD77X",
+   "Down x3"
+  ],
+  "title": "About OpenGD77X, line 4"
+ },
+ {
+  "file": "network-status-1.png",
+  "path": [
+   "Link running"
+  ],
+  "title": "Network status: overview"
+ },
+ {
+  "file": "network-status-2.png",
+  "path": [
+   "Link running",
+   "Down x1"
+  ],
+  "title": "Network status: USB network"
+ },
+ {
+  "file": "network-status-3.png",
+  "path": [
+   "Link running",
+   "Down x2"
+  ],
+  "title": "Network status: RF network"
+ },
+ {
+  "file": "network-status-4.png",
+  "path": [
+   "Link running",
+   "Down x3"
+  ],
+  "title": "Network status: RF modem"
+ }
+]
