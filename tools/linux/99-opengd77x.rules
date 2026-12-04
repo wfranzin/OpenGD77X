@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: MIT - Copyright (c) 2026 OpenGD77X contributors
+# OpenGD77X on Linux: flash and calibrate without sudo.
+# Install:  sudo cp 99-opengd77x.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger
+# Your user also needs the serial port group:  sudo usermod -aG dialout $USER   (log out and in again)
+
+# GD-77 / DM-1801 in firmware-update (DFU) mode: the firmware loader
+SUBSYSTEM=="usb", ATTR{idVendor}=="15a2", ATTR{idProduct}=="0073", MODE="0660", TAG+="uaccess"
+
+# OpenGD77X running (USB network + serial port): the backup and calibration tools
+SUBSYSTEM=="usb", ATTR{idVendor}=="1209", ATTR{idProduct}=="0001", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="0001", MODE="0660", TAG+="uaccess"
