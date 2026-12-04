@@ -1,0 +1,172 @@
+[
+ {
+  "file": "desktop/first-use.png",
+  "page": "/radio#status",
+  "title": "First use: callsign and password reminders"
+ },
+ {
+  "file": "mobile/first-use.png",
+  "page": "/radio#status",
+  "title": "First use: callsign and password reminders"
+ },
+ {
+  "file": "desktop/voice-channel.png",
+  "page": "/voice",
+  "title": "Radio > Voice Channel"
+ },
+ {
+  "file": "desktop/voice-channels.png",
+  "page": "/cps#channels",
+  "title": "Radio > Voice Channels"
+ },
+ {
+  "file": "desktop/voice-zones.png",
+  "page": "/cps#zones",
+  "title": "Radio > Voice Zones"
+ },
+ {
+  "file": "desktop/dtmf-contacts.png",
+  "page": "/cps#dtmf",
+  "title": "Radio > DTMF Contacts"
+ },
+ {
+  "file": "desktop/radio-settings.png",
+  "page": "/cps#radio",
+  "title": "Radio > Radio Settings"
+ },
+ {
+  "file": "desktop/voice-encryption.png",
+  "page": "/radio#keys",
+  "title": "Radio > Voice Encryption"
+ },
+ {
+  "file": "desktop/data-status.png",
+  "page": "/radio#status",
+  "title": "Network > Data Status"
+ },
+ {
+  "file": "desktop/wireless-link.png",
+  "page": "/radio#wireless",
+  "title": "Network > Wireless Link"
+ },
+ {
+  "file": "desktop/network-settings.png",
+  "page": "/radio#network",
+  "title": "Network > Network Settings"
+ },
+ {
+  "file": "desktop/device-settings.png",
+  "page": "/radio#system",
+  "title": "System > Device Settings"
+ },
+ {
+  "file": "desktop/backup-restore.png",
+  "page": "/backup",
+  "title": "System > Backup Restore"
+ },
+ {
+  "file": "desktop/file-storage.png",
+  "page": "/files",
+  "title": "System > File Storage"
+ },
+ {
+  "file": "desktop/calibration.png",
+  "page": "/radio#rfcal",
+  "title": "System > Calibration"
+ },
+ {
+  "file": "desktop/about.png",
+  "page": "/about",
+  "title": "System > About"
+ },
+ {
+  "file": "desktop/voice-channel-editor.png",
+  "page": "/cps#channels",
+  "title": "Radio > Voice Channels: a channel opened"
+ },
+ {
+  "file": "mobile/voice-channel.png",
+  "page": "/voice",
+  "title": "Radio > Voice Channel"
+ },
+ {
+  "file": "mobile/voice-channels.png",
+  "page": "/cps#channels",
+  "title": "Radio > Voice Channels"
+ },
+ {
+  "file": "mobile/voice-zones.png",
+  "page": "/cps#zones",
+  "title": "Radio > Voice Zones"
+ },
+ {
+  "file": "mobile/dtmf-contacts.png",
+  "page": "/cps#dtmf",
+  "title": "Radio > DTMF Contacts"
+ },
+ {
+  "file": "mobile/radio-settings.png",
+  "page": "/cps#radio",
+  "title": "Radio > Radio Settings"
+ },
+ {
+  "file": "mobile/voice-encryption.png",
+  "page": "/radio#keys",
+  "title": "Radio > Voice Encryption"
+ },
+ {
+  "file": "mobile/data-status.png",
+  "page": "/radio#status",
+  "title": "Network > Data Status"
+ },
+ {
+  "file": "mobile/wireless-link.png",
+  "page": "/radio#wireless",
+  "title": "Network > Wireless Link"
+ },
+ {
+  "file": "mobile/network-settings.png",
+  "page": "/radio#network",
+  "title": "Network > Network Settings"
+ },
+ {
+  "file": "mobile/device-settings.png",
+  "page": "/radio#system",
+  "title": "System > Device Settings"
+ },
+ {
+  "file": "mobile/backup-restore.png",
+  "page": "/backup",
+  "title": "System > Backup Restore"
+ },
+ {
+  "file": "mobile/file-storage.png",
+  "page": "/files",
+  "title": "System > File Storage"
+ },
+ {
+  "file": "mobile/calibration.png",
+  "page": "/radio#rfcal",
+  "title": "System > Calibration"
+ },
+ {
+  "file": "mobile/about.png",
+  "page": "/about",
+  "title": "System > About"
+ },
+ {
+  "file": "mobile/voice-channel-editor.png",
+  "page": "/cps#channels",
+  "title": "Radio > Voice Channels: a channel opened"
+ },
+ {
+  "file": "desktop/data-status-diagnostics.png",
+  "page": "/radio#status",
+  "title": "Network > Data Status: Diagnostics opened"
+ },
+ {
+  "file": "mobile/menu-open.png",
+  "page": "/radio#status",
+  "title": "The side menu on a phone (Menu button)"
+ }
+]
